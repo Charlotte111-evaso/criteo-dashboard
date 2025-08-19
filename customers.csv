@@ -1,0 +1,101 @@
+customer_id,campaign_id,segment,acquisition_channel
+U001,C001,Tech Savvy,Search Engine
+U002,C002,Bargain Hunter,Email
+U003,C001,Tech Savvy,Referral
+U004,C001,Tech Savvy,Social Media
+U005,C002,Bargain Hunter,Social Media
+U006,C002,Impulse Buyer,Email
+U007,C004,Luxury Shopper,Social Media
+U008,C002,Impulse Buyer,Search Engine
+U009,C003,Bargain Hunter,Email
+U010,C003,Tech Savvy,Social Media
+U011,C004,Tech Savvy,Search Engine
+U012,C003,Luxury Shopper,Social Media
+U013,C004,Tech Savvy,Referral
+U014,C001,Luxury Shopper,Search Engine
+U015,C002,Tech Savvy,Social Media
+U016,C002,Luxury Shopper,Social Media
+U017,C002,Tech Savvy,Referral
+U018,C003,Impulse Buyer,Search Engine
+U019,C002,Luxury Shopper,Search Engine
+U020,C002,Luxury Shopper,Social Media
+U021,C002,Bargain Hunter,Email
+U022,C004,Impulse Buyer,Search Engine
+U023,C002,Luxury Shopper,Social Media
+U024,C002,Tech Savvy,Search Engine
+U025,C004,Luxury Shopper,Social Media
+U026,C002,Luxury Shopper,Email
+U027,C004,Impulse Buyer,Referral
+U028,C002,Luxury Shopper,Email
+U029,C002,Luxury Shopper,Referral
+U030,C004,Luxury Shopper,Email
+U031,C002,Impulse Buyer,Social Media
+U032,C001,Tech Savvy,Email
+U033,C002,Impulse Buyer,Social Media
+U034,C004,Impulse Buyer,Referral
+U035,C003,Tech Savvy,Social Media
+U036,C003,Luxury Shopper,Social Media
+U037,C003,Impulse Buyer,Email
+U038,C004,Tech Savvy,Search Engine
+U039,C002,Tech Savvy,Search Engine
+U040,C002,Bargain Hunter,Search Engine
+U041,C002,Tech Savvy,Search Engine
+U042,C004,Tech Savvy,Social Media
+U043,C003,Luxury Shopper,Email
+U044,C001,Bargain Hunter,Social Media
+U045,C001,Impulse Buyer,Social Media
+U046,C002,Bargain Hunter,Referral
+U047,C002,Luxury Shopper,Referral
+U048,C002,Bargain Hunter,Search Engine
+U049,C004,Luxury Shopper,Referral
+U050,C004,Tech Savvy,Email
+U051,C002,Tech Savvy,Search Engine
+U052,C001,Bargain Hunter,Email
+U053,C001,Tech Savvy,Social Media
+U054,C002,Tech Savvy,Social Media
+U055,C003,Tech Savvy,Email
+U056,C003,Impulse Buyer,Email
+U057,C002,Impulse Buyer,Email
+U058,C004,Impulse Buyer,Email
+U059,C001,Tech Savvy,Referral
+U060,C003,Impulse Buyer,Referral
+U061,C004,Tech Savvy,Social Media
+U062,C001,Impulse Buyer,Search Engine
+U063,C001,Bargain Hunter,Email
+U064,C002,Impulse Buyer,Email
+U065,C004,Bargain Hunter,Search Engine
+U066,C004,Bargain Hunter,Social Media
+U067,C004,Tech Savvy,Social Media
+U068,C001,Tech Savvy,Email
+U069,C002,Impulse Buyer,Referral
+U070,C004,Bargain Hunter,Referral
+U071,C001,Bargain Hunter,Referral
+U072,C001,Impulse Buyer,Search Engine
+U073,C004,Luxury Shopper,Referral
+U074,C004,Bargain Hunter,Email
+U075,C003,Bargain Hunter,Social Media
+U076,C001,Luxury Shopper,Social Media
+U077,C001,Impulse Buyer,Email
+U078,C001,Tech Savvy,Email
+U079,C001,Tech Savvy,Email
+U080,C004,Tech Savvy,Email
+U081,C001,Tech Savvy,Referral
+U082,C003,Luxury Shopper,Email
+U083,C003,Bargain Hunter,Search Engine
+U084,C004,Bargain Hunter,Search Engine
+U085,C004,Luxury Shopper,Social Media
+U086,C001,Impulse Buyer,Social Media
+U087,C001,Bargain Hunter,Search Engine
+U088,C002,Luxury Shopper,Social Media
+U089,C002,Luxury Shopper,Search Engine
+U090,C002,Impulse Buyer,Search Engine
+U091,C001,Luxury Shopper,Social Media
+U092,C002,Luxury Shopper,Social Media
+U093,C001,Bargain Hunter,Search Engine
+U094,C003,Bargain Hunter,Search Engine
+U095,C002,Luxury Shopper,Referral
+U096,C003,Tech Savvy,Social Media
+U097,C004,Luxury Shopper,Social Media
+U098,C001,Luxury Shopper,Email
+U099,C003,Bargain Hunter,Referral
+U100,C004,Tech Savvy,Social Media

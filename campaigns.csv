@@ -1,0 +1,5 @@
+campaign_id,region,country,launch_date,end_date,budget
+C001,EMEA,France,2025-01-01,2025-01-31,5000
+C002,Americas,USA,2025-01-05,2025-01-30,8000
+C003,APAC,Japan,2025-01-10,2025-02-10,7000
+C004,EMEA,Germany,2025-01-15,2025-02-05,6000
